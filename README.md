@@ -63,7 +63,3 @@ wa-bridge/
 | Status `440` (conflict) | Close the Chrome window before running `bot.mjs` |
 | Puppeteer fails to launch | Set `CHROME_PATH` env var to your Chrome executable |
 | npm install hangs | Use `--timeout=180000` flag |
-
-## License
-
-ISC
